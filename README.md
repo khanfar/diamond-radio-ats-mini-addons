@@ -4,9 +4,9 @@ Optional binary companions for the Diamond Radio ATS Mini dual-boot system. Inst
 
 ## Available add-ons
 
-- **Internet Radio 1.1.0** — Internet audio stations, language groups, favorites, and custom stations. Available for 16 MB and 8 MB receivers. The current package preserves all decoded audio when the playback buffer is full, preventing rushed or unnaturally fast speech.
-- **Internet TV 1.0.9 — test release** — Internet TV and FM audio output for 16 MB receivers. Internet TV can still experience audio underruns and video pauses.
-- **IP Camera 1.0.0 — test release** — a separate video-only MJPEG/H.264 camera companion for 16 MB receivers. Includes persistent editable settings, a full on-screen character keyboard, and selectable Hikvision, Dahua, Reolink, Tapo, and custom stream-path presets. No camera credentials are included in the package.
+- **Internet Radio 1.1.1** — Internet audio stations, language groups, favorites, and custom stations for 16 MB and 8 MB receivers. Uses the Espressif MP3 decoder, preserves decoded audio under buffer backpressure, opens directly through an authorized add-on launch, and shows the local FM output frequency.
+- **Internet TV 1.0.10 — test release** — Internet TV and FM audio output for 16 MB receivers. Starts at 67.5 MHz and retains a manually selected carrier across station switches. Audio underruns and video pauses remain known limitations.
+- **IP Camera 1.0.1 — test release** — a separate video-only MJPEG/H.264 camera companion for 16 MB receivers. Includes persistent editable settings, a QWERTY on-screen keyboard, stream-path presets, and a visible BACK TO DIAMOND action. No camera credentials are included.
 
 ## Requirements
 
@@ -15,7 +15,7 @@ Optional binary companions for the Diamond Radio ATS Mini dual-boot system. Inst
 - A Diamond Radio receiver firmware that includes the **ADD-ONS** menu.
 - Wi-Fi Internet access for streaming. Add-ons are not standalone receiver firmware and must be launched from Diamond Radio.
 
-The v1.0.3 release contains Dual Boot manager v2.4 for 16 MB and 8 MB hardware plus the current add-on packages. The same manager update is included in the current ATS Mini website dual-boot package. Manager v2.4 retains slot protection, complete SHA-256 verification, companion identity/ABI/manifest/CRC checks, and support for both older and current ESP-IDF application descriptors.
+The v1.0.4 release contains Dual Boot manager v2.4 for 16 MB and 8 MB hardware plus the current add-on packages. The manager's OTA version chooser now includes BACK, which returns without downloading or installing. The same manager update is included in the current ATS Mini website dual-boot package. Manager v2.4 retains slot protection, complete SHA-256 verification, companion identity/ABI/manifest/CRC checks, and support for both older and current ESP-IDF application descriptors.
 
 ## Install with Diamond Dual Boot
 
