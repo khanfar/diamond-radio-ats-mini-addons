@@ -5,13 +5,16 @@ Optional binary companions for the Diamond Radio ATS Mini dual-boot system. Inst
 ## Available add-ons
 
 - **Internet Radio 1.1.0** — Internet audio stations, language groups, favorites, and custom stations. Available for 16 MB and 8 MB receivers. The current package preserves all decoded audio when the playback buffer is full, preventing rushed or unnaturally fast speech.
-- **Internet TV + Camera 1.0.9 — test release** — Internet TV, MJPEG/H.264 IP cameras, and FM audio output for 16 MB receivers. Camera video and colors are working; Internet TV can still experience audio underruns and video pauses.
+- **Internet TV 1.0.9 — test release** — Internet TV and FM audio output for 16 MB receivers. Internet TV can still experience audio underruns and video pauses.
+- **IP Camera 1.0.0 — test release** — a separate video-only MJPEG/H.264 camera companion for 16 MB receivers. Includes persistent editable settings, a full on-screen character keyboard, and selectable Hikvision, Dahua, Reolink, Tapo, and custom stream-path presets. No camera credentials are included in the package.
 
 ## Requirements
 
-- Diamond Dual Boot with add-on installation support.
+- Diamond Dual Boot with add-on installation support. Dual Boot v2.3 or later is required to see all three separate Radio, TV, and Camera choices; v2.2 continues to support the Radio package.
 - A Diamond Radio receiver firmware that includes the **ADD-ONS** menu.
 - Wi-Fi Internet access for streaming. Add-ons are not standalone receiver firmware and must be launched from Diamond Radio.
+
+The v1.0.2 release also contains Dual Boot manager v2.3 for 16 MB and 8 MB hardware. The same manager update is included in the current ATS Mini website dual-boot package. Manager v2.3 preserves the existing slot-protection and verified-install behavior while adding the separate Camera package.
 
 ## Install with Diamond Dual Boot
 
