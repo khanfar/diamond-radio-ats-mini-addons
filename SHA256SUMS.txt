@@ -1,0 +1,2 @@
+7e91317ffd720f1e6df6825ce4021a9d0284807ab6d20be6a836ebaaa1e50cf1  diamond-mini-radio-16mb.bin
+d4b57d501fcc312990459fe207f608df622f408e8fc1c3be414251d50423b586  diamond-mini-radio-8mb.bin

@@ -4,7 +4,7 @@ Optional binary companions for the Diamond Radio ATS Mini dual-boot system. Inst
 
 ## Available add-ons
 
-- **Internet Radio 1.1.0** — Internet audio stations, language groups, favorites, and custom stations. Available for 16 MB and 8 MB receivers.
+- **Internet Radio 1.1.0** — Internet audio stations, language groups, favorites, and custom stations. Available for 16 MB and 8 MB receivers. The current package preserves all decoded audio when the playback buffer is full, preventing rushed or unnaturally fast speech.
 - **Internet TV + Camera 1.0.9 — test release** — Internet TV, MJPEG/H.264 IP cameras, and FM audio output for 16 MB receivers. Camera video and colors are working; Internet TV can still experience audio underruns and video pauses.
 
 ## Requirements
