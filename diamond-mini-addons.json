@@ -1,22 +1,54 @@
 {
   "project": "diamond_mini_addons",
   "abi": 1,
+  "addons": [
+    {
+      "id": 1,
+      "name": "INTERNET RADIO",
+      "project": "diamond_mini_radio",
+      "version": "1.1.0",
+      "url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-radio-16mb.bin",
+      "size16": 2255376,
+      "sha256_16": "7e91317ffd720f1e6df6825ce4021a9d0284807ab6d20be6a836ebaaa1e50cf1",
+      "url8": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-radio-8mb.bin",
+      "size8": 2255376,
+      "sha256_8": "d4b57d501fcc312990459fe207f608df622f408e8fc1c3be414251d50423b586"
+    },
+    {
+      "id": 2,
+      "name": "INTERNET TV",
+      "project": "diamond_mini_tv",
+      "version": "1.0.9-test",
+      "url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-tv-16mb.bin",
+      "size16": 1116592,
+      "sha256_16": "9985b9aae313aed210d704da8cc5f1f13c669d93019715d9fcab8832b09efdb8"
+    },
+    {
+      "id": 3,
+      "name": "IP CAMERA",
+      "project": "diamond_mini_camera",
+      "version": "1.0.0-test",
+      "url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-camera-16mb.bin",
+      "size16": 1116624,
+      "sha256_16": "d42577dbc694b2866c3249f6b8c2da535e9b3a565c2ca87db8732a1559412875"
+    }
+  ],
   "radio_name": "INTERNET RADIO",
   "radio_version": "1.1.0",
-  "radio_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.2/diamond-mini-radio-16mb.bin",
+  "radio_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-radio-16mb.bin",
   "radio_size16": 2255376,
   "radio_sha256_16": "7e91317ffd720f1e6df6825ce4021a9d0284807ab6d20be6a836ebaaa1e50cf1",
-  "radio_url8": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.2/diamond-mini-radio-8mb.bin",
+  "radio_url8": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-radio-8mb.bin",
   "radio_size8": 2255376,
   "radio_sha256_8": "d4b57d501fcc312990459fe207f608df622f408e8fc1c3be414251d50423b586",
   "tv_name": "INTERNET TV",
   "tv_version": "1.0.9-test",
-  "tv_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.2/diamond-mini-tv-16mb.bin",
+  "tv_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-tv-16mb.bin",
   "tv_size16": 1116592,
   "tv_sha256_16": "9985b9aae313aed210d704da8cc5f1f13c669d93019715d9fcab8832b09efdb8",
   "camera_name": "IP CAMERA",
   "camera_version": "1.0.0-test",
-  "camera_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.2/diamond-mini-camera-16mb.bin",
+  "camera_url16": "https://github.com/khanfar/diamond-radio-ats-mini-addons/releases/download/v1.0.3/diamond-mini-camera-16mb.bin",
   "camera_size16": 1116624,
   "camera_sha256_16": "d42577dbc694b2866c3249f6b8c2da535e9b3a565c2ca87db8732a1559412875"
 }

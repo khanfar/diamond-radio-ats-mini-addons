@@ -10,11 +10,12 @@ Optional binary companions for the Diamond Radio ATS Mini dual-boot system. Inst
 
 ## Requirements
 
-- Diamond Dual Boot with add-on installation support. Dual Boot v2.3 or later is required to see all three separate Radio, TV, and Camera choices; v2.2 continues to support the Radio package.
+- Diamond Dual Boot v2.4 or later is recommended. It reads the add-on names, versions, hardware packages, and verification metadata dynamically from the official catalog. Compatible future catalog entries appear without a manager update for each new add-on.
+- Dual Boot v2.3 continues to show the three legacy Radio, TV, and Camera choices; v2.2 supports the legacy Radio and TV choices.
 - A Diamond Radio receiver firmware that includes the **ADD-ONS** menu.
 - Wi-Fi Internet access for streaming. Add-ons are not standalone receiver firmware and must be launched from Diamond Radio.
 
-The v1.0.2 release also contains Dual Boot manager v2.3 for 16 MB and 8 MB hardware. The same manager update is included in the current ATS Mini website dual-boot package. Manager v2.3 preserves the existing slot-protection and verified-install behavior while adding the separate Camera package.
+The v1.0.3 release contains Dual Boot manager v2.4 for 16 MB and 8 MB hardware plus the current add-on packages. The same manager update is included in the current ATS Mini website dual-boot package. Manager v2.4 retains slot protection, complete SHA-256 verification, companion identity/ABI/manifest/CRC checks, and support for both older and current ESP-IDF application descriptors.
 
 ## Install with Diamond Dual Boot
 
